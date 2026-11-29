@@ -57,6 +57,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 
 ## Landing Pages, Forms & Lead Capture
 
+- [Poptin](https://www.poptin.com/) - Targeted website popups and forms that capture leads and connect to email campaigns.
 - [Unbounce](https://unbounce.com/) - Drag-and-drop landing page builder with A/B testing and AI copy tools.
 - [Instapage](https://instapage.com/) - Landing page platform focused on ad-to-page personalization.
 - [Typeform](https://www.typeform.com/) - Conversational forms and surveys for lead capture.
