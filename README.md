@@ -77,6 +77,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Pipedrive](https://www.pipedrive.com/) - Visual, pipeline-first CRM built for small sales teams.
 - [Close](https://close.com/) - CRM with built-in calling and email, aimed at SMB sales teams.
 - [Attio](https://attio.com/) - Flexible, data-model-driven CRM popular with startups.
+- [GramClaw](https://gramclaw.com/) - Telegram CRM with a shared inbox, pipeline and follow-up sequences sent from your own Telegram accounts.
 
 ## Account-Based Marketing (ABM)
 
