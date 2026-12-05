@@ -37,6 +37,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Lusha](https://www.lusha.com/) - Contact and company data with a browser extension for prospecting.
 - [Cognism](https://www.cognism.com/) - Compliant B2B contact data with strong EMEA phone coverage.
 - [RocketReach](https://rocketreach.co/) - Contact lookup by name, company, or LinkedIn profile.
+- [US Public Records Lead Sources](https://github.com/joshb124/us-public-records-lead-sources) - Official free US government open-data APIs for B2B trigger leads (new businesses, licenses, FMCSA, UCC, Form D, and NPI).
 
 ## Email Outreach & Sequencing
 
