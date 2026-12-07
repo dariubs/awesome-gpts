@@ -37,6 +37,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Lusha](https://www.lusha.com/) - Contact and company data with a browser extension for prospecting.
 - [Cognism](https://www.cognism.com/) - Compliant B2B contact data with strong EMEA phone coverage.
 - [RocketReach](https://rocketreach.co/) - Contact lookup by name, company, or LinkedIn profile.
+- [EasyLeadCloud](https://easyleadcloud.com/) - Pay-as-you-go B2B lead database with live DNS MX-verified emails, direct phones, and CSV exports across 181 countries.
 
 ## Email Outreach & Sequencing
 
