@@ -85,6 +85,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [RollWorks](https://www.rollworks.com/) - ABM platform aimed at mid-market teams.
 - [Terminus](https://terminus.com/) - Account-based marketing and advertising orchestration.
 
+- **[Kitchen ABM Skills](https://github.com/Kitchen-Technologies/abm-skills)** - 120 open-source account-based marketing agent skills for B2B SaaS. Covers buying committee mapping, ad creative, channel strategy, platform evaluation, and 15+ industry verticals.
 ## Cold Calling & Dialers
 
 - [Orum](https://www.orum.com/) - AI-assisted parallel dialer for outbound sales teams.
