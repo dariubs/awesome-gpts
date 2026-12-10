@@ -37,6 +37,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Lusha](https://www.lusha.com/) - Contact and company data with a browser extension for prospecting.
 - [Cognism](https://www.cognism.com/) - Compliant B2B contact data with strong EMEA phone coverage.
 - [RocketReach](https://rocketreach.co/) - Contact lookup by name, company, or LinkedIn profile.
+- [Whimbrel: Medtech Research](https://whimbrelresearch.com/) - Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app.
 
 ## Email Outreach & Sequencing
 
