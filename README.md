@@ -74,6 +74,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 
 - [HubSpot CRM](https://www.hubspot.com/products/crm) - Free-tier CRM tightly integrated with marketing and sales tools.
 - [Salesforce Sales Cloud](https://www.salesforce.com/products/sales-cloud/) - The dominant enterprise CRM platform.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Lets sales teams qualify accounts against product criteria and track deals from their AI assistant.
 - [Pipedrive](https://www.pipedrive.com/) - Visual, pipeline-first CRM built for small sales teams.
 - [Close](https://close.com/) - CRM with built-in calling and email, aimed at SMB sales teams.
 - [Attio](https://attio.com/) - Flexible, data-model-driven CRM popular with startups.
